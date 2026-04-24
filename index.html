@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SimLife — Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for the SimLife mobile app." />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+        color: #111618;
+        line-height: 1.6;
+        background: #fff;
+      }
+      header { border-bottom: 1px solid #e5e7eb; padding-bottom: 20px; margin-bottom: 32px; }
+      h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: -0.02em; }
+      h2 { font-size: 20px; margin-top: 36px; margin-bottom: 10px; color: #111618; }
+      p, li { font-size: 16px; color: #374151; }
+      a { color: #ec4899; }
+      .muted { color: #6b7280; font-size: 14px; }
+      ul { padding-left: 22px; }
+      .card {
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin: 16px 0;
+        font-size: 15px;
+      }
+      footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>SimLife — Privacy Policy</h1>
+      <p class="muted">Last updated: April 24, 2026</p>
+    </header>
+
+    <p>
+      This Privacy Policy describes how <strong>SimLife</strong> ("we", "us", "the app") collects, uses, and
+      shares information when you use our mobile application available on Google Play and the Apple App Store.
+      By using SimLife, you agree to this policy.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect the following categories of information:</p>
+    <ul>
+      <li>
+        <strong>Device identifier.</strong> A random, app-generated device ID stored securely on your device
+        (via Expo SecureStore) to associate your AI tool history and chat sessions with your device. We do
+        <em>not</em> collect hardware identifiers (IMEI, advertising ID) or your phone number.
+      </li>
+      <li>
+        <strong>User-generated content.</strong> Text, prompts, notes, code snippets, emails, chat messages,
+        and other content you submit to the AI tools so we can generate a response.
+      </li>
+      <li>
+        <strong>Camera images.</strong> If you tap the camera button inside a tool or chat, we capture the
+        photo you take and send it to our AI providers for processing. We do not access your camera in the
+        background.
+      </li>
+      <li>
+        <strong>Photo library.</strong> If you attach an image, we read only the photo you select.
+      </li>
+      <li>
+        <strong>Microphone audio.</strong> If you use voice input, we record audio only while the microphone
+        button is active and send it to our transcription provider. The audio is not retained after transcription.
+      </li>
+      <li>
+        <strong>Usage data.</strong> Basic technical events such as AI calls, token counts, and cost, tied to
+        your device ID, used for rate limiting and cost accounting.
+      </li>
+      <li>
+        <strong>Feedback.</strong> Messages you voluntarily submit through the in-app feedback form.
+      </li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>To deliver AI responses to your prompts (chat, email, code, notes, stories, recipes, translations, etc.).</li>
+      <li>To transcribe your voice input into text.</li>
+      <li>To generate speech audio for text-to-speech playback.</li>
+      <li>To analyze medical reports and other content you share with the Health Companion tool.</li>
+      <li>To save your sessions, favorites, and history so you can return to them later.</li>
+      <li>To monitor service health, prevent abuse, and improve the product.</li>
+    </ul>
+
+    <h2>3. Third-Party AI Providers</h2>
+    <p>
+      SimLife sends your prompts, images, and audio to third-party AI services that process the data on our
+      behalf. These providers act as data processors:
+    </p>
+    <ul>
+      <li><strong>Google (Gemini)</strong> — text generation. See Google&rsquo;s privacy policy.</li>
+      <li><strong>OpenAI</strong> — text-to-speech (voice output).</li>
+      <li><strong>Groq</strong> — speech-to-text (voice transcription).</li>
+      <li><strong>Convex</strong> — secure backend database for storing your sessions and generated content.</li>
+    </ul>
+    <div class="card">
+      We do not sell your personal information. We do not use your content to train AI models.
+      Prompts sent to providers are governed by each provider&rsquo;s API data-use policy.
+    </div>
+
+    <h2>4. Permissions We Request</h2>
+    <ul>
+      <li><strong>Camera</strong> — only when you choose to take a photo inside the app.</li>
+      <li><strong>Microphone</strong> — only while you are actively using voice input.</li>
+      <li><strong>Photo library</strong> — only when you choose to attach an image.</li>
+      <li><strong>Internet</strong> — required to communicate with our AI services.</li>
+    </ul>
+    <p>You can revoke these permissions at any time in your device settings.</p>
+
+    <h2>5. Data Retention</h2>
+    <p>
+      Your AI sessions, generated content, and feedback are stored on our backend (Convex) for as long as
+      your device ID is active. You can delete your data at any time from the app&rsquo;s Settings screen or by
+      contacting us (see below). Audio recordings used for transcription are not retained after processing.
+    </p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>
+      SimLife is not directed at children under 13. The Kids Stories feature is designed for a parent or
+      guardian to use with a child. We do not knowingly collect personal information from children. If you
+      believe a child has provided us personal data, please contact us and we will delete it.
+    </p>
+
+    <h2>7. Security</h2>
+    <p>
+      We transmit all data over HTTPS. Device identifiers are stored using the platform&rsquo;s secure storage
+      (Keychain on iOS, EncryptedSharedPreferences on Android). Backend data is stored on Convex with access
+      controls. No system is 100% secure, and we cannot guarantee absolute security.
+    </p>
+
+    <h2>8. Your Rights</h2>
+    <p>
+      Depending on your jurisdiction (GDPR, CCPA, etc.), you may have the right to access, correct, export,
+      or delete your data, and to withdraw consent. To exercise any of these rights, email us at the address
+      below. We will respond within 30 days.
+    </p>
+
+    <h2>9. International Transfers</h2>
+    <p>
+      Your data may be processed on servers located outside your country, including in the United States,
+      by the providers listed in Section 3. By using SimLife you consent to this transfer.
+    </p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>
+      We may update this policy from time to time. Material changes will be announced in the app or on this
+      page. The &ldquo;Last updated&rdquo; date above reflects the most recent revision.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      Questions, data requests, or complaints? Email
+      <a href="mailto:simlifedevs@gmail.com">simlifedevs@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 SimLife. All rights reserved.
+    </footer>
+  </body>
+</html>
